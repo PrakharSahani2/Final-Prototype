@@ -21,3 +21,6 @@ logs/
 *.tar
 *.model
 *.bin
+
+destination_1/models/
+*.gguf
