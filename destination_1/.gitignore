@@ -1,0 +1,23 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.env
+.DS_Store
+
+# Playwright / browser binaries
+playwright-report/
+test-results/
+
+# Data outputs
+results.csv
+screenshots/
+uploads/
+logs/
+
+# Large artifacts
+*.zip
+*.tar
+*.model
+*.bin
